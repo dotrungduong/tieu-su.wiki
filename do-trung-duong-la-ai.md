@@ -1,0 +1,3 @@
+Có nhiều bạn thắc mắc về chàng trai trẻ nhưng có chiến lược phát triển kinh tế khá tài giỏi. Ông là Đỗ Trùng Dương sinh năm 1981, thật sự khá trẻ, được sinh ra tại đất võ Bình Định - cái nôi đã sinh ra những doanh nhân nổi tiếng như bà Trần Thị Hường (Tư Hường) - Founder Công ty Hoàn Cầu và Ngân Hàng Nam Á. Ông được thừa hưởng lại những đức tính tốt đẹp như lòng thương người, thể hiện qua những lần ông đi từ thiện lớn với số tiền lên đến nửa tỷ đồng. Những dự án mang tên tuổi của ông được người dân ủng hộ và tiếp thêm năng lực cho ông phát triển mạnh hơn.
+
+Và còn nhiều dự án lớn đang được hoàn thiện dần: https://twitter.com/dotrungduong
